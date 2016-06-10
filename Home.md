@@ -1,6 +1,6 @@
 POOL-AID:   Pool-Shot-Tracking-using-FPGA
 =============================
-<img src = "./source/logo_bg.png">
+![](https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/logo_bg.png)
 [Video here](https://www.youtube.com/watch?v=7V0d5P2D2YU)
 
 [Final report](./source/CSE145Pool-aidfinalreport.pdf)
@@ -56,7 +56,7 @@ To improve identification accuracy we converted the algorithm to HSV space and i
 
 A selection of ball images used and accuracy on the test set is reported below. If we take into account the images that contain no balls, our average accuracy is slightly less than 95%, however we expect this to be less of a problem with improvements made in ball detection. In general, our classifier performs worse on striped balls.
 
-<html> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </html> ![CLASSFY DEMO](./source/CompositeImage.png)  <html> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </html>  <img src="./source/FinalAccuracyResults.jpg" alt="CLASSFT DEMO" width="546" height="280" />
+<html> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </html> ![CLASSFY DEMO](https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/CompositeImage.png)  <html> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </html>  <img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/FinalAccuracyResults.jpg" alt="CLASSFT DEMO" width="546" height="280" />
 
 <html><br></html>
 ####Dynamic Table Identification(April 30th)
@@ -77,14 +77,15 @@ Before being implemented in HLS, we will need to convert all of our code from hi
 
 For the shot recommendation we need to know the angle with which to hit a cue ball, "A," to make a target ball, "B," go into a pocket (blue arrow). We apply physics to calculate the collision point (CP) from the initial location values. Note that the velocity of the cue ball, "A," is user dependant. We can calculate the velocity vector of ball "B."
 
-<img src="./source/ShotDiagram.png" width="296.6" height="420"> <img src="./source/collision_demo.png" width="389.9" height="420">
+<img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/collision_physics.png" width="296.6" height="420"> 
+<img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/collision_demo.png" width="389.9" height="420">
 
 <html><br></html>
 ####Shot suggestion(May 17th)
 
 The purpose of this milestone is to help player to learn better of the game siuation and make the best decision. Our work provides the best calculated path of white ball to generate easy shots for player. While ideally we want to recommend a sequence of balls to hit to maximize the outcome of the game, however recommending the most hittable shot on the table satisfies this milestone.
 
-<img src="./source/shot_suggestion.png" width="389.9" height="420">
+<img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/shot_suggestion_demo.gif">
 
 ----------
 
@@ -112,13 +113,14 @@ Through working on this project we found that the following key steps are needed
 5. Upload everything onto the board and processor.
 
 Screenshots of our HLS and IP block design are shown below:
-<img src="./source/HLS_coding.JPG" width="600" height="300">
+<img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/HLS_coding.JPG" width="600" height="300">
 
-<img src="./source/IP_block_design2.JPG" width="600" height="300">
+<img src="https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/IP_block_design2.JPG" width="600" height="300">
 
 Unfortunately we found that this was much harder to complete than expected. While we were unable to load frames and actually accelerate object detection, we were able to output solid color bars form the FPGA HDMI port.
 
-![](./source/FPGA1.png) ![](./source/FPGA2.png)
+![](https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/FPGA1.png) 
+![](https://github.com/SamuelLBau/Pool-Shot-Tracking-using-FPGA/blob/master/source/FPGA2.png)
 
 Other improvements and future work:
 
